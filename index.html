@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Хегарти о рекламе. Превращая интеллект в магию — Хегарти Джон</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav class="side-dots" id="side-dots" aria-label="Уровни"></nav>
+
+    <main class="world" id="world">
+        <img src="iceberg.png" alt="Айсберг" class="world-bg" />
+        <div id="levels"></div>
+    </main>
+
+    <div class="modal hidden" id="modal" role="dialog" aria-modal="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-box">
+            <button class="modal-close" id="modal-close" aria-label="Закрыть">×</button>
+            <h2 id="modal-title"></h2>
+            <div class="modal-level" id="modal-level"></div>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
